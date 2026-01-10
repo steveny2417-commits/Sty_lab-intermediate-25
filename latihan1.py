@@ -1,23 +1,18 @@
+kata_rahasia = "python"
+tebakan_benar = ""
 
 while True:
+    tebak = input("Guess a letter: ").lower() 
     
-    nama = input("masukan nama mu wak: ") 
-    
-    
-    if nama == 'a': 
-        print("login")
-        break 
-    elif nama == 'b':
-        print("login")
-        break 
-    elif nama == 'c':
-        print("login")
-        break 
-    elif nama == 'd':
-        print("login")
-        break 
+    if not tebak.isalpha() or len(tebak) != 1:
+        print("insert the majigcal letter")
+        continue
+
+    if tebak in kata_rahasia:
+        print(f"Yes! '{tebak}'thats the one.")
+        tebakan_benar += tebak
     else:
-        print("lu ")
-        
+        print(f"No, '{tebak}' is not in the secret word '{kata_rahasia}'.")
+
 
 
